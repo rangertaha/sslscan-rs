@@ -295,7 +295,7 @@ Other differences:
 ## Documentation
 
 The docs site at https://rangertaha.github.io/sslscan-rs/ is published by the
-Pages workflow when a release is tagged. `sslscan-rs -h` and the man page
+Pages workflow when it is run by hand. `sslscan-rs -h` and the man page
 in the packages list every option. See also
 [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and the
 [CHANGELOG](CHANGELOG.md).
