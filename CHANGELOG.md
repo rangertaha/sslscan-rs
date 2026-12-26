@@ -34,5 +34,5 @@ All notable changes to this project are kept here. The format follows
   output, scans of local openssl s_server and rustls servers, and a
   side-by-side comparison with sslscan.
 
-[Unreleased]: https://github.com/rangertaha/sslscan-rs/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/rangertaha/sslscan-rs/releases/tag/v0.1.0
+[Unreleased]: https://github.com/rangertaha/sslscan-rs/commits/main
+[0.1.0]: https://crates.io/crates/sslscan-rs/0.1.0
