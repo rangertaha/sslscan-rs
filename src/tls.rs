@@ -311,7 +311,9 @@ pub fn parse_ssl2_server_hello(data: &[u8]) -> Option<Vec<u32>> {
     let specs = m.get(11 + cert_len..11 + cert_len + specs_len)?;
     Some(
         specs
-            .chunks_exact(3)
+            .as_chunks::<3>()
+            .0
+            .iter()
             .map(|c| u32::from_be_bytes([0, c[0], c[1], c[2]]))
             .collect(),
     )
